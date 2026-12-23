@@ -1029,6 +1029,17 @@ h2.hero-subtext {
         
     }
 
+     .cbd-section {
+        background-image: url(images/cbdkare-products.jpg);
+        background-size: cover;
+        background-position: center;
+        display: grid;
+        justify-items: center;
+        padding-top: 5rem;
+        padding-bottom: 5rem;
+        
+    }
+
     .specials-section-two {
         background-image: url(images/groove.jpg);
         background-size: cover;
